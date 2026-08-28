@@ -13,14 +13,6 @@
 | **Público do documento** | Liderança, time de engenharia, design, QA e stakeholders de negócio |
 | **Documentos derivados** | `02-UXUI-spec`, `03-backlog`, `04-qa-report`, `05-vv-report`, `06-rollout-plan`, `07-*` |
 
-> **Nota de escopo (herdada de `01 §1`):** o "estado entregue" descrito originalmente em `00` (app
-> em produção v1.0.2, Supabase, GitHub Pages, mobile via Expo/WebView) é **hipotético/pedagógico** —
-> o repositório real, na data desta consolidação, contém apenas `briefing.md`. As "decisões de
-> tecnologia" da seção 11 abaixo devem ser lidas como **ponto de partida assumido** para quando a
-> construção começar, não como arquitetura já validada em produção. Note também que `02-UXUI-spec.md`
-> e `03-backlog.md` já foram construídos a partir de `briefing.md`, não desta linha de documentos —
-> `00/01/00-F` seguem sendo um exercício autocontido de VN, mantido coerente internamente.
-
 ---
 
 ## 1. Resumo executivo (TL;DR)
