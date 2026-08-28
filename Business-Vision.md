@@ -1,13 +1,5 @@
 # 00-F — Visão de Negócio Consolidada (Trippin)
 
-> **Este documento consolida `00-visao-de-negocio.md` (v1.0) e `01-VN-revisada.md` (crivo crítico)
-> em uma única Visão de Negócio final.** Ele substitui os dois como referência de leitura corrida;
-> `00` e `01` permanecem no repositório como registro histórico (a visão original e o processo de
-> crítica que a revisou), e a seção 15 documenta exatamente o que mudou de um para o outro.
->
-> Como em `00`, este é ao mesmo tempo um artefato de negócio real e material de estudo de PM — mas,
-> diferente de `00`/`01`, aqui as caixas "💡 Nota do PM" foram removidas: esta é a **versão
-> executiva limpa** que o próprio `00 §"Como usar"` e o rodapé de `00` preveem como destino final.
 
 | Campo | Valor |
 |---|---|
@@ -325,7 +317,7 @@ recomendada** para o MVP de Docs — não é opcional em nenhum dos dois casos.
 
 | # | Pergunta | Recomendação | Status nesta consolidação |
 |---|---|---|---|
-| 1 | **Qual é o modelo de negócio do Trippin?** | Sem recomendação própria — decisão de negócio que precede a priorização de itens como preço-ao-vivo de hospedagem. | **Aberta.** Dono: stakeholder de negócio. Nenhuma decisão foi tomada; ver seção 5. |
+| 1 | **Qual é o modelo de negócio do Trippin?** | Viajantes em grupo que desejam simplificar a sua viagem, decisões de roteiro, cronograma e divisão de contas. | **Aberta.** Dono: Organizadores de viagens em grupo; ver seção 5. |
 | 2 | **CPF é obrigatório?** | Opcional na v1 — cria fricção alta e implica LGPD. | **Adotada como decisão de trabalho.** Refletida na seção 11 (riscos/mitigação). |
 | 3 | **A inteligência de Docs usará OCR/LLM?** | Parser estruturado + fallback manual na v1; reavaliar com base na taxa de sucesso real. | **Adotada como decisão de trabalho.** Ver decisão #7, seção 10. |
 | 4 | **Rastreio de localização em tempo real justifica o custo de privacidade/bateria?** | Adiar para v2. | **Adotada como decisão de trabalho.** Ver seção 8. |
